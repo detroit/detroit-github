@@ -1,5 +1,11 @@
 # Detroit GitHub Tool
 
+## Moved into Detroit
+
+This repository's code and history are now in the Detroit repository,
+under [`plugins/detroit-github`](https://github.com/detroit/detroit/tree/master/plugins/detroit-github). Its release tags there are named `detroit-github-VERSION`.
+This repository is archived.
+
 [Website](http://rubyworks.github.com/detroit-github) /
 [Report Issue](http://github.com/rubyworks/detroit-github/issues) /
 [Development](http://github.com/rubyworks/detroit-github)
